@@ -104,7 +104,7 @@ Gambar dataset tidak disertakan di repositori ini karena ukurannya besar dan hak
 - Wiljarhan (F1G125078), La Ode Ihwal Rafael (F1G125037), dan Audryl Aulya G. (F1G125054).
 - **Dosen pengampu:** Ilham Julian Efendi, S.T., M.T..
 - **Mata kuliah:** Kecerdasan Buatan, Program Studi Ilmu Komputer, FMIPA, Universitas Halu Oleo.
-- **Paper dan slide presentasi:** dikumpulkan terpisah, tidak disertakan di repositori ini.
+- **Paper, materi slide presentasi, dan video presentasi:** dikumpulkan terpisah melalui platform pengumpulan tugas dosen (EduTask), sehingga tidak disertakan di repositori ini.
 - **Referensi utama:**
   - Y. Zheng dkk., "KRS-Net: A classification approach based on deep learning for koi with high similarity," *Biology*, 2022.
   - N. Srivastava dkk., "Dropout: A simple way to prevent neural networks from overfitting," *JMLR*, 2014.
