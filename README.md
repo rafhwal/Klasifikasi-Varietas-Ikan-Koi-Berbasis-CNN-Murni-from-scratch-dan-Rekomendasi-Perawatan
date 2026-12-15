@@ -15,9 +15,8 @@ Proyek ini mengklasifikasikan foto ikan koi ke dalam **5 kelas** (Kohaku, Showa,
 ```
 ├── README.md
 ├── requirements.txt
-└── notebooks/
-    ├── Klasifikasi_Koi_CNN_Murni_Sesuai_PPT.ipynb
-    └── Klasifikasi_Koi_CNN_Murni_Final.ipynb
+├── Klasifikasi_Koi_CNN_Murni_Sesuai_PPT.ipynb
+└── Klasifikasi_Koi_CNN_Murni_Final.ipynb
 ```
 
 | Notebook | Isi | Buka di Colab |
