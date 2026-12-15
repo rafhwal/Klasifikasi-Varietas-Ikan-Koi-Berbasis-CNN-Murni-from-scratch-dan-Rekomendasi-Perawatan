@@ -56,7 +56,7 @@ Ini **prototipe sederhana berbasis aturan**, bukan sistem rekomendasi yang dival
 ## Cara menjalankan di Colab
 
 1. Buka notebook lewat tombol **Open in Colab** pada tabel di atas.
-2. Siapkan dataset (lihat bagian berikutnya), lalu unggah `Dataset_gabungan.zip` ke Google Drive. Lokasi bawaan notebook adalah `MyDrive/Jenis_Ikan_Koi/Dataset_gabungan.zip`. Jika lokasinya berbeda, ubah `ZIP_PATH` atau `DATASET_DIR_DRIVE` di sel konfigurasi (sel kode pertama).
+2. Siapkan dataset (lihat bagian berikutnya), lalu simpan di Google Drive-mu. Lokasi bawaan notebook adalah `MyDrive/Jenis_Ikan_Koi/Dataset_gabungan.zip` (atau folder `Dataset_gabungan` di lokasi yang sama). Jika lokasinya berbeda, ubah `ZIP_PATH` atau `DATASET_DIR_DRIVE` di sel konfigurasi (sel kode pertama).
 3. Aktifkan GPU lewat *Runtime → Change runtime type → T4 GPU* (opsional, CPU juga bisa karena datanya kecil).
 4. Jalankan semua sel dari atas ke bawah (*Runtime → Run all*) dan izinkan akses Google Drive saat diminta.
 5. Untuk bagian demo di notebook Final, unggah foto koi (atau foto lain untuk melihat penolakan) saat sel unggah berjalan.
@@ -84,8 +84,9 @@ Dataset_gabungan/
 - **Komposisi:** 5 kelas seimbang, **170 gambar per kelas** (850 gambar total). Kelas **Other** berisi varietas koi selain keempat kelas target serta potongan latar kolam tanpa ikan.
 - **Pembersihan:** pemeriksaan berkas rusak, deteksi duplikat otomatis (korelasi gambar), dan pemeriksaan kebocoran antar-pembagian data.
 - **Pembagian:** 70% latih, 15% validasi, 15% uji per kelas, yaitu 590 / 130 / 130 gambar. Pembagian dilakukan sebelum augmentasi.
-- **Tautan dataset gabungan:** [Dataset_gabungan.zip (Google Drive)](https://drive.google.com/file/d/1km6iKNeFSuxsL-DL0DUPvIAU1GNYALu1/view?usp=sharing). Unduh file ini dan letakkan di `MyDrive/Jenis_Ikan_Koi/` agar sesuai dengan `ZIP_PATH` bawaan notebook.
-- **Menyusun ulang (opsional):** dataset gabungan berasal dari gambar pada kedua sumber di atas yang telah dipilih, dibersihkan, dan dikelompokkan ke lima folder kelas.
+- **Tautan dataset gabungan:** [folder Dataset_gabungan (Google Drive)](https://drive.google.com/drive/folders/1QeAbtfw48-bpC80ZlXnZ07m9ZWya32nM?usp=sharing). Unduh isinya, lalu letakkan di `MyDrive/Jenis_Ikan_Koi/` agar sesuai dengan `ZIP_PATH` atau `DATASET_DIR_DRIVE` bawaan notebook (notebook bisa membaca zip maupun folder).
+- **manifest.csv:** berkas di folder Drive yang sama, mencatat gambar yang dipakai beserta asal sumbernya (koim atau imkoi).
+- **Menyusun ulang (opsional):** dataset gabungan berasal dari gambar pada kedua sumber di atas yang telah dipilih, dibersihkan, dan dikelompokkan ke lima folder kelas. Daftar gambar dan asalnya ada di `manifest.csv`.
 
 Gambar dataset tidak disertakan di repositori ini karena ukurannya besar dan hak penggunaannya mengikuti sumber aslinya.
 
