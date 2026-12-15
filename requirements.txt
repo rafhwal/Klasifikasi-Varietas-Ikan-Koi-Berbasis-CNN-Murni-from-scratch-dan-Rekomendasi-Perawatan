@@ -1,0 +1,7 @@
+# Daftar library yang dipakai notebook.
+# Di Google Colab semuanya sudah terpasang, jadi file ini hanya untuk menjalankan di komputer sendiri.
+tensorflow
+numpy
+matplotlib
+pillow
+scikit-learn
