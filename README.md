@@ -67,8 +67,6 @@ Dataset gabungan dikumpulkan dari dua sumber di Kaggle:
 - **koim:** [Koi Image Dataset](https://www.kaggle.com/datasets/rayhannnn/koi-image-dataset/data?select=dataset)
 - **imkoi:** [Dataset Images Koi](https://www.kaggle.com/datasets/farizp/dataset-images-koi)
 
-Lisensi dan ketentuan penggunaan mengikuti halaman Kaggle masing-masing sumber. [ISI: tulis jenis lisensi tiap sumber setelah memeriksa halamannya].
-
 Struktur folder yang dibaca notebook:
 
 ```
