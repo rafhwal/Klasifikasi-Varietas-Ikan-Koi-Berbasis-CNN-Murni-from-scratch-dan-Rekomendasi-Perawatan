@@ -15,7 +15,6 @@ Proyek ini mengklasifikasikan foto ikan koi ke dalam **5 kelas** (Kohaku, Showa,
 ```
 ├── README.md
 ├── requirements.txt
-├── manifest.csv                      daftar gambar dataset gabungan dan kelasnya
 └── notebooks/
     ├── Klasifikasi_Koi_CNN_Murni_Sesuai_PPT.ipynb
     └── Klasifikasi_Koi_CNN_Murni_Final.ipynb
@@ -23,8 +22,8 @@ Proyek ini mengklasifikasikan foto ikan koi ke dalam **5 kelas** (Kohaku, Showa,
 
 | Notebook | Isi | Buka di Colab |
 |---|---|---|
-| `Klasifikasi_Koi_CNN_Murni_Sesuai_PPT.ipynb` | Alur klasifikasi lima kelas. Output yang tersimpan di dalamnya adalah hasil yang dipakai pada PPT dan paper. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/NAMA-REPO/blob/main/notebooks/Klasifikasi_Koi_CNN_Murni_Sesuai_PPT.ipynb) |
-| `Klasifikasi_Koi_CNN_Murni_Final.ipynb` | Alur yang sama, ditambah bagian 13-15: prototipe foto → varietas → saran umum, penolakan foto yang tidak dikenali, dan uji ambang keyakinan. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/NAMA-REPO/blob/main/notebooks/Klasifikasi_Koi_CNN_Murni_Final.ipynb) |
+| `Klasifikasi_Koi_CNN_Murni_Sesuai_PPT.ipynb` | Alur klasifikasi lima kelas. Output yang tersimpan di dalamnya adalah hasil yang dipakai pada PPT dan paper. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/17Uv4Q4sy0Y0GQiaUpcah_bWwmGZ5N05Z?usp=sharing) |
+| `Klasifikasi_Koi_CNN_Murni_Final.ipynb` | Alur yang sama, ditambah bagian 13-15: prototipe foto → varietas → saran umum, penolakan foto yang tidak dikenali, dan uji ambang keyakinan. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/14cLPvTAo8TIrN5FpBsluyk0C6vp1hXu8?usp=sharing) |
 
 ## Hasil
 
@@ -85,8 +84,8 @@ Dataset_gabungan/
 - **Komposisi:** 5 kelas seimbang, **170 gambar per kelas** (850 gambar total). Kelas **Other** berisi varietas koi selain keempat kelas target serta potongan latar kolam tanpa ikan.
 - **Pembersihan:** pemeriksaan berkas rusak, deteksi duplikat otomatis (korelasi gambar), dan pemeriksaan kebocoran antar-pembagian data.
 - **Pembagian:** 70% latih, 15% validasi, 15% uji per kelas, yaitu 590 / 130 / 130 gambar. Pembagian dilakukan sebelum augmentasi.
-- **Menyusun ulang:** unduh kedua dataset dari tautan di atas, pilih gambar sesuai `manifest.csv`, lalu tempatkan ke folder kelas masing-masing di `Dataset_gabungan/`, kemudian kompres menjadi `Dataset_gabungan.zip`. [ISI: sesuaikan dengan kolom `manifest.csv` kalian].
-- **Tautan dataset gabungan:** [ISI: tautan Google Drive `Dataset_gabungan.zip`, atur akses "Siapa saja yang memiliki link"].
+- **Tautan dataset gabungan:** [Dataset_gabungan.zip (Google Drive)](https://drive.google.com/file/d/1km6iKNeFSuxsL-DL0DUPvIAU1GNYALu1/view?usp=sharing). Unduh file ini dan letakkan di `MyDrive/Jenis_Ikan_Koi/` agar sesuai dengan `ZIP_PATH` bawaan notebook.
+- **Menyusun ulang (opsional):** dataset gabungan berasal dari gambar pada kedua sumber di atas yang telah dipilih, dibersihkan, dan dikelompokkan ke lima folder kelas.
 
 Gambar dataset tidak disertakan di repositori ini karena ukurannya besar dan hak penggunaannya mengikuti sumber aslinya.
 
@@ -101,8 +100,9 @@ Gambar dataset tidak disertakan di repositori ini karena ukurannya besar dan hak
 
 ## Tim, dosen, dan referensi
 
-- **Kelompok 6:** Wiljarhan, La Ode Ihwal Rafael (F1G125037), dan Audryl Aulya G. [ISI: NIM anggota lain].
-- **Dosen pengampu:** [ISI: nama dosen mata kuliah Kecerdasan Buatan].
+- **Kelompok 6:**
+- Wiljarhan (F1G125078), La Ode Ihwal Rafael (F1G125037), dan Audryl Aulya G. (F1G125054).
+- **Dosen pengampu:** Ilham Julian Efendi, S.T., M.T..
 - **Mata kuliah:** Kecerdasan Buatan, Program Studi Ilmu Komputer, FMIPA, Universitas Halu Oleo.
 - **Paper dan slide presentasi:** dikumpulkan terpisah, tidak disertakan di repositori ini.
 - **Referensi utama:**
@@ -112,7 +112,3 @@ Gambar dataset tidak disertakan di repositori ini karena ukurannya besar dan hak
   - D. P. Kingma dan J. Ba, "Adam: A method for stochastic optimization," *ICLR*, 2015.
   - M. Abadi dkk., "TensorFlow: A system for large-scale machine learning," *OSDI*, 2016.
   - Daftar pustaka lengkap ada pada paper.
-- **Anggota:** [ISI: nama dan NIM semua anggota]
-- **Dosen pengampu:** [ISI: nama dosen mata kuliah Kecerdasan Buatan]
-- **Mata kuliah:** Kecerdasan Buatan, Universitas Haluoleo
-- **Referensi:** [ISI: daftar referensi, misalnya dokumentasi TensorFlow/Keras, artikel CNN, dan sumber dataset]
